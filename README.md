@@ -15,7 +15,7 @@ Designed for defensive triage. No scripts here bypass any protection or
 tamper with game state — they only observe.
 
 Companion writeup (how these were used during an actual triage) at
-<https://example.com/writeups>.
+<https://ndtn3010-site.pages.dev/writeups>.
 
 ## Usage
 
